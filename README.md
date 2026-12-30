@@ -16,7 +16,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 - `content/profile.json`：简介、职位、邮箱和 CV 文件路径。
 - `content/papers.json`：论文标题、作者（保留论文署名顺序）、期刊、年份、卷（`volume`）、期（`number`）、页码（`pages`，用 `--` 连接）、文章编号（`article_number`）、摘要、PDF 和 DOI。
-- `content/coverage.json`：按论文分别列出作者解读（`Author commentary`）、媒体访谈与机构报道（`Media coverage`）、政策报告或简报引用（`Policy citation`）和学术文献引用（`Academic citation`）。引用附原文页码，注明涉及的早期版本、附录或专栏。要在首页精选区展示某条报道或政策引用，给该链接同时填写简短介绍 `highlight` 和出处 `outlet`。首页与论文页共用链接。
+- `content/coverage.json`：按论文列出戴若尘参与署名的解读（`Author commentary`）、研究报道（`Media coverage`）、政策报告或简报引用（`Policy citation`）和经济学综述（`Review article`）。不收录合作者的个人访谈或一般学术论文的引用。综述优先核对 Annual Review of Economics、JEP、JEL 等期刊，标明引用页码及所引版本。首页精选可从作者解读、研究报道和政策引用中选取，同时填写简短介绍 `highlight` 和出处 `outlet`，与论文页共用链接。
 - `content/earlier-research.json`：可选的早期研究列表。已列为 Working Papers 的论文统一在 `content/papers.json` 维护。
 - `content/grants.json`：主页与 CV 共用的两个基金项目，保留可核实的名称、类别、编号和执行期；新项目英文标题为中文标题的译名。
 - `papers/`：对外提供的论文 PDF 与 BibTeX。

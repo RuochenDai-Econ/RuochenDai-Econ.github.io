@@ -11,19 +11,9 @@
         {
           "label": "VoxDev (2026)",
           "url": "https://voxdev.org/topic/macroeconomics-growth/why-some-entrepreneurs-start-more-firms",
-          "title": "Why some entrepreneurs start more firms"
-        }
-      ]
-    },
-    {
-      "label": "Media coverage",
-      "links": [
-        {
-          "label": "Faculti interview with Loren Brandt (2024)",
-          "url": "https://faculti.net/serial-entrepreneurship-in-china",
-          "title": "Serial Entrepreneurship in China",
-          "highlight": "Loren Brandt on why some entrepreneurs start more than one firm",
-          "outlet": "Faculti interview · 2024"
+          "title": "Why some entrepreneurs start more firms",
+          "highlight": "Why some entrepreneurs start more firms",
+          "outlet": "VoxDev · 2026"
         }
       ]
     },
@@ -91,16 +81,6 @@
           "label": "VoxDev (on the 2018 draft)",
           "url": "https://voxdev.org/topic/firms/community-networks-and-growth-private-enterprise-china",
           "title": "Community networks and the growth of private enterprise in China"
-        }
-      ]
-    },
-    {
-      "label": "Academic citation",
-      "links": [
-        {
-          "label": "Barwick et al., American Economic Review (2023, p. 1175, citing the 2018 draft)",
-          "url": "https://panlebarwick.github.io/papers/Referral_BLPW.pdf#page=6",
-          "title": "Information, Mobile Communication, and Referral Effects"
         }
       ]
     }

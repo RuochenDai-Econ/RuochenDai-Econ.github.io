@@ -95,7 +95,7 @@ def coverage_rows(paper_id):
     rows = []
     for group in coverage.get(paper_id, []):
         label = group['label']
-        citation = label in ('Policy citation', 'Academic citation')
+        citation = label in ('Policy citation', 'Review article')
         if citation and len(group['links']) > 1:
             label += 's'
         links = [f'<a href="{escape(link["url"])}" title="{escape(link["title"])}">'
@@ -190,10 +190,10 @@ for paper in earlier_research:
 all_ids = [p['id'] for p in papers + earlier_research]
 assert len(set(all_ids)) == len(all_ids)
 assert set(coverage).issubset(all_ids)
-featured = {'Media coverage': [], 'Policy citation': []}
+featured = {'Author commentary': [], 'Media coverage': [], 'Policy citation': []}
 for paper_id, groups in coverage.items():
     labels = [group['label'] for group in groups]
-    assert set(labels) <= {'Author commentary', 'Media coverage', 'Policy citation', 'Academic citation'}, paper_id
+    assert set(labels) <= {'Author commentary', 'Media coverage', 'Policy citation', 'Review article'}, paper_id
     assert len(labels) == len(set(labels)), paper_id
     for group in groups:
         assert group['links'], paper_id
@@ -201,6 +201,7 @@ for paper_id, groups in coverage.items():
             assert link['url'].startswith('https://'), paper_id
             assert bool(link.get('highlight')) == bool(link.get('outlet')), paper_id
             if link.get('highlight'):
+                assert group['label'] in featured, paper_id
                 featured[group['label']].append(link)
 
 categories = [
@@ -247,7 +248,7 @@ for grant in grants:
 
 # Reuse the source URLs from the paper pages for the selected links on Home.
 highlights = []
-for link in featured['Media coverage'] + featured['Policy citation']:
+for link in featured['Author commentary'] + featured['Media coverage'] + featured['Policy citation']:
     highlights.append(f'<li><span>{escape(link["outlet"])}</span>'
                       f'<a href="{escape(link["url"])}">{escape(link["highlight"])}</a></li>')
 
