@@ -16,7 +16,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 - `content/profile.json`：简介、职位、邮箱和 CV 文件路径。
 - `content/papers.json`：论文标题、作者（保留论文署名顺序）、期刊、年份、卷（`volume`）、期（`number`）、页码（`pages`，用 `--` 连接）、文章编号（`article_number`）、摘要、PDF 和 DOI。
-- `content/coverage.json`：每篇论文最多显示两栏。`Author commentary` 收录论文作者署名的原创研究解读，`Policy citation` 收录主要国际机构正式报告中的引用，附章节或页码。有对应链接时才显示该栏。
+- `content/coverage.json`：按论文分别列出作者解读（`Author commentary`）、媒体访谈与机构报道（`Media coverage`）、政策报告或简报引用（`Policy citation`）和学术文献引用（`Academic citation`）。引用附原文页码，注明涉及的早期版本、附录或专栏。要在首页精选区展示某条报道或政策引用，给该链接同时填写简短介绍 `highlight` 和出处 `outlet`。首页与论文页共用链接。
 - `content/earlier-research.json`：可选的早期研究列表。已列为 Working Papers 的论文统一在 `content/papers.json` 维护。
 - `content/grants.json`：主页与 CV 共用的两个基金项目，保留可核实的名称、类别、编号和执行期；新项目英文标题为中文标题的译名。
 - `papers/`：对外提供的论文 PDF 与 BibTeX。
@@ -39,7 +39,7 @@ python3 scripts/build.py
 
 - `Community Networks and Entrepreneurship in a Developing Economy`：Working Paper。
 - `Export Destinations, Quality, and Automation: Evidence from China`：Working Paper；文件名中的 JIE 不作为发表信息。
-- `Serial Entrepreneurship in China`：Publications，AEJ: Macroeconomics, forthcoming。
+- `Serial Entrepreneurship in China`：Publications，AEJ: Macroeconomics, 2027, 19(1), 230–264。
 
 标题、署名与摘要以用户提供的论文为准，PDF 本身未修改。摘要仅整理 PDF 换行、断词和排版字符，不改写研究内容。任职与研究兴趣参考用户的 CV 和 [中央财经大学教师页](https://econ.cufe.edu.cn/info/1033/6641.htm)。教师页与论文标题存在差异时使用论文首页标题。中文论文保留中文标题和摘要。
 
@@ -59,7 +59,7 @@ Research 下的 English Publications、中文发表、Working Papers 分别显�
 
 BibTeX 将卷、期、页码分别输出为 `volume`、`number`、`pages`。为兼容传统 BibTeX 样式，Elsevier 文章编号也输出在 `pages` 中；`note` 记录 Forthcoming、Working paper 或明确的审稿状态；R&R 和 conditional acceptance 的期刊不写入已发表文献的 `journal` 字段。没有正式卷期的论文不编造卷期。网页与 BibTeX 共用这些结构化字段。
 
-本轮核对以所提供 PDF 为基础，并补充 [JLEO 正式卷期 42(3):906–933](https://academic.oup.com/jleo/issue/42/3)、[AEJ 论文 DOI 与 forthcoming 状态](https://www.aeaweb.org/articles?id=10.1257/mac.20240030)、[经济管理学刊 3(2):55–82](https://ccj.pku.edu.cn/article/info?id=581530139787333)。
+本轮核对以所提供 PDF 为基础，并补充 [JLEO 正式卷期 42(3):906–933](https://academic.oup.com/jleo/issue/42/3)、[AEJ 正式卷期 19(1):230–264](https://www.aeaweb.org/articles?id=10.1257/mac.20240030)、[经济管理学刊 3(2):55–82](https://ccj.pku.edu.cn/article/info?id=581530139787333)。
 
 ## 同步更新 CV
 

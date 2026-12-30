@@ -94,10 +94,15 @@ def publication_details(paper):
 def coverage_rows(paper_id):
     rows = []
     for group in coverage.get(paper_id, []):
+        label = group['label']
+        citation = label in ('Policy citation', 'Academic citation')
+        if citation and len(group['links']) > 1:
+            label += 's'
         links = [f'<a href="{escape(link["url"])}" title="{escape(link["title"])}">'
                  f'{escape(link["label"])}</a>' for link in group['links']]
-        rows.append(f'<p><span class="coverage-label">{escape(group["label"])}:</span> '
-                    + ' · '.join(links) + '</p>')
+        separator = '<br>' if citation else ' · '
+        rows.append(f'<div><span class="coverage-label">{escape(label)}</span>'
+                    + '<span>' + separator.join(links) + '</span></div>')
     return '        <div class="paper-coverage">' + ''.join(rows) + '</div>\n' if rows else ''
 
 
@@ -185,10 +190,18 @@ for paper in earlier_research:
 all_ids = [p['id'] for p in papers + earlier_research]
 assert len(set(all_ids)) == len(all_ids)
 assert set(coverage).issubset(all_ids)
+featured = {'Media coverage': [], 'Policy citation': []}
 for paper_id, groups in coverage.items():
     labels = [group['label'] for group in groups]
-    assert set(labels) <= {'Author commentary', 'Policy citation'}, paper_id
+    assert set(labels) <= {'Author commentary', 'Media coverage', 'Policy citation', 'Academic citation'}, paper_id
     assert len(labels) == len(set(labels)), paper_id
+    for group in groups:
+        assert group['links'], paper_id
+        for link in group['links']:
+            assert link['url'].startswith('https://'), paper_id
+            assert bool(link.get('highlight')) == bool(link.get('outlet')), paper_id
+            if link.get('highlight'):
+                featured[group['label']].append(link)
 
 categories = [
     ('english', 'English Publications', 'research/', 'publication', 'en'),
@@ -232,6 +245,12 @@ for grant in grants:
                       f'<p>{escape(grant["funder"])} · {escape(grant["type"])}<br>'
                       f'Grant No. {grant["number"]}{period}</p></article>')
 
+# Reuse the source URLs from the paper pages for the selected links on Home.
+highlights = []
+for link in featured['Media coverage'] + featured['Policy citation']:
+    highlights.append(f'<li><span>{escape(link["outlet"])}</span>'
+                      f'<a href="{escape(link["url"])}">{escape(link["highlight"])}</a></li>')
+
 biography = '\n'.join('<p>' + escape(paragraph) + '</p>' for paragraph in profile['biography'])
 home = f'''<main id="main" class="home-page">
     <section class="profile" aria-labelledby="name">
@@ -255,6 +274,10 @@ home = f'''<main id="main" class="home-page">
       <div><h2 id="research-heading">Research</h2><p>Entrepreneurship · Firm dynamics · Development economics</p></div>
       <div class="research-intro"><p>My work examines how entrepreneurs create and grow firms, and how networks, institutions, and technology shape these decisions.</p>
         <a href="research/">Publications &amp; working papers →</a></div>
+    </section>
+    <section class="home-coverage" aria-labelledby="coverage-heading">
+      <h2 id="coverage-heading">Selected Media &amp; Citations</h2>
+      <ul>{''.join(highlights)}</ul>
     </section>
     <section class="home-grants" aria-labelledby="grants-heading">
       <h2 id="grants-heading">Research Grants</h2>

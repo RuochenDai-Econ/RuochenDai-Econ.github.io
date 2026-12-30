@@ -16,12 +16,36 @@
       ]
     },
     {
+      "label": "Media coverage",
+      "links": [
+        {
+          "label": "Faculti interview with Loren Brandt (2024)",
+          "url": "https://faculti.net/serial-entrepreneurship-in-china",
+          "title": "Serial Entrepreneurship in China",
+          "highlight": "Loren Brandt on why some entrepreneurs start more than one firm",
+          "outlet": "Faculti interview · 2024"
+        }
+      ]
+    },
+    {
       "label": "Policy citation",
       "links": [
         {
           "label": "EBRD Transition Report 2026–27 (ch. 4, p. 113, fn. 17)",
           "url": "https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/Transition%20Report%202026-27/chapters/transition-report-2026-27-ch4.pdf#page=12",
-          "title": "EBRD Transition Report 2026–27, Chapter 4"
+          "title": "EBRD Transition Report 2026–27, Chapter 4",
+          "highlight": "How a founder’s track record can influence access to funding",
+          "outlet": "EBRD · Transition Report 2026–27, p. 113"
+        }
+      ]
+    },
+    {
+      "label": "Academic citation",
+      "links": [
+        {
+          "label": "De Vera et al., Small Business Economics (2026, p. 1013, citing the 2025 draft)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01213-8.pdf#page=19",
+          "title": "Serial entrepreneurs and the macroeconomy"
         }
       ]
     }
@@ -36,6 +60,47 @@
           "title": "Industrial Clusters, Networks, and Resilience of Firms to the Covid-19 Shock in China"
         }
       ]
+    },
+    {
+      "label": "Policy citation",
+      "links": [
+        {
+          "label": "FAO, The State of Food and Agriculture 2021 (ch. 3, p. 59)",
+          "url": "https://www.fao.org/4/cb4476en/cb4476en.pdf#page=87",
+          "title": "The State of Food and Agriculture 2021: Making Agrifood Systems More Resilient to Shocks and Stresses",
+          "highlight": "How industrial clusters helped firms in China during lockdowns",
+          "outlet": "FAO · The State of Food and Agriculture 2021, p. 59"
+        },
+        {
+          "label": "ERIA Policy Brief 2022-01 (p. 4)",
+          "url": "https://www.eria.org/uploads/media/policy-brief/Mapping-Innovation-Driven-Entrepreneurial-Ecosystems-An-Overview-%28NO.-2022-01-MAY-2022%29_rev2.pdf#page=4",
+          "title": "Mapping Innovation-Driven Entrepreneurial Ecosystems: An Overview"
+        }
+      ]
+    }
+  ],
+  "community-networks": [
+    {
+      "label": "Media coverage",
+      "links": [
+        {
+          "label": "NBER Bulletin on Entrepreneurship (2023, on the earlier NBER working paper)",
+          "url": "https://www.nber.org/be/20232/rural-population-density-linked-chinese-entrepreneurial-development",
+          "title": "Rural Population Density Linked to Chinese Entrepreneurial Development",
+          "highlight": "How hometown networks shaped entrepreneurship in China",
+          "outlet": "NBER Bulletin on Entrepreneurship · 2023"
+        }
+      ]
+    },
+    {
+      "label": "Academic citation",
+      "links": [
+        {
+          "label": "Ghatak and Mookherjee, Annual Review of Economics (2025, p. 529, citing an earlier version)",
+          "url": "https://personal.lse.ac.uk/ghatak/Misallocation_ARE_Final.pdf#page=19",
+          "title": "Misallocating Misallocation?"
+        }
+      ]
     }
   ],
   "community-origins": [
@@ -48,9 +113,34 @@
           "title": "Community networks and the growth of private enterprise in China"
         }
       ]
+    },
+    {
+      "label": "Academic citation",
+      "links": [
+        {
+          "label": "Munshi, Annual Review of Economics (2020, pp. 513–515, on the 2019 draft)",
+          "url": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/f/3899/files/2021/08/Social-Networks-and-Migration.pdf#page=11",
+          "title": "Social Networks and Migration"
+        },
+        {
+          "label": "Barwick et al., American Economic Review (2023, online appendix, p. 5, citing the VoxDev column)",
+          "url": "https://assets.aeaweb.org/asset-server/files/18489.pdf#page=5",
+          "title": "Information, Mobile Communication, and Referral Effects — Online Appendix"
+        }
+      ]
     }
   ],
   "ecommerce-entrepreneurship": [
+    {
+      "label": "Media coverage",
+      "links": [
+        {
+          "label": "Peking University, Center for Enterprise Research (2026, 中文)",
+          "url": "https://cer.gsm.pku.edu.cn/info/1022/1303.htm",
+          "title": "中心最新JLEO研究：电子商务，如何让“外地青年”逆袭当老板？"
+        }
+      ]
+    },
     {
       "label": "Policy citation",
       "links": [
@@ -64,8 +154,23 @@
   ],
   "smes-covid": [
     {
+      "label": "Author commentary",
+      "links": [
+        {
+          "label": "《知识分子》财新博客 (2020, first survey wave)",
+          "url": "https://zhishifenzi.blog.caixin.com/archives/222226",
+          "title": "6成企业现金流撑不过3个月：北大调研中小微企业最需要什么"
+        }
+      ]
+    },
+    {
       "label": "Policy citation",
       "links": [
+        {
+          "label": "World Bank Research & Policy Brief No. 46 (2021, p. 1, citing the 2020 working paper)",
+          "url": "https://documents1.worldbank.org/curated/en/577501619186435038/pdf/Productivity-in-the-Time-of-COVID-19-Evidence-from-East-Asia-and-Pacific.pdf#page=1",
+          "title": "Productivity in the Time of COVID-19: Evidence from East Asia and Pacific"
+        },
         {
           "label": "Asian Development Bank Institute (2021, ch. 8, pp. 286–288)",
           "url": "https://www.adb.org/sites/default/files/publication/739596/covid-19-impacts-and-policy-options-web.pdf#page=310",

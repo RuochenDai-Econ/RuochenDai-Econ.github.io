@@ -69,8 +69,9 @@ h1, h2, h3 { color: var(--accent); }
 .journal em { font-weight: 500; }
 .paper-links { margin-bottom: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; font-size: 14px; }
 .paper-links span { color: #a69a9a; }
-.paper-coverage { margin-top: 9px; font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
-.paper-coverage p { margin: 3px 0 0; }
+.paper-coverage { margin-top: 12px; font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; }
+.paper-coverage > div { display: grid; grid-template-columns: 145px 1fr; gap: 12px; margin-top: 4px; }
+.paper-coverage a, .home-coverage a { display: inline-block; max-width: 100%; text-wrap: balance; }
 .coverage-label { color: var(--muted); }
 .earlier-research { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 28px; }
 .paper-abstract { margin-top: 8px; }
@@ -111,14 +112,19 @@ h1, h2, h3 { color: var(--accent); }
   .research-page section > h2 { font-size: 22px; margin-bottom: 4px; }
   .paper { padding: 22px 0; }
   .paper h3 { font-size: 18px; }
+  .paper-coverage > div { display: block; margin-top: 10px; }
+  .coverage-label { display: block; }
   .site-footer { display: block; margin: 0 24px; font-size: 11px; }
   .site-footer a { display: block; margin-top: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print { .site-header, .site-footer, .section-nav, .back-top { display: none; } .paper { break-inside: avoid; } .page-heading { padding: 10px 0 30px; } }
 
-.home-grants { border-top: 1px solid var(--line); padding: 32px 0 36px; }
-.home-grants h2 { font-size: 25px; font-weight: 500; margin: 0 0 24px; }
+.home-grants, .home-coverage { border-top: 1px solid var(--line); padding: 32px 0 36px; }
+.home-grants h2, .home-coverage h2 { font-size: 25px; font-weight: 500; margin: 0 0 24px; }
+.home-coverage ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 48px; }
+.home-coverage span { display: block; color: var(--muted); font-size: 14px; margin-bottom: 3px; }
+@media (max-width: 680px) { .home-coverage ul { grid-template-columns: 1fr; } }
 .grant { margin-bottom: 24px; max-width: 900px; }
 .grant h3 { font-size: 17px; font-weight: 500; margin: 0 0 8px; }
 .grant p { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
