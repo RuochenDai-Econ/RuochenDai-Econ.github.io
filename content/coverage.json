@@ -38,16 +38,6 @@
           "outlet": "EBRD · Transition Report 2026–27, p. 113"
         }
       ]
-    },
-    {
-      "label": "Academic citation",
-      "links": [
-        {
-          "label": "De Vera et al., Small Business Economics (2026, p. 1013, citing the 2025 draft)",
-          "url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01213-8.pdf#page=19",
-          "title": "Serial entrepreneurs and the macroeconomy"
-        }
-      ]
     }
   ],
   "clusters-covid": [
@@ -91,16 +81,6 @@
           "outlet": "NBER Bulletin on Entrepreneurship · 2023"
         }
       ]
-    },
-    {
-      "label": "Academic citation",
-      "links": [
-        {
-          "label": "Ghatak and Mookherjee, Annual Review of Economics (2025, p. 529, citing an earlier version)",
-          "url": "https://personal.lse.ac.uk/ghatak/Misallocation_ARE_Final.pdf#page=19",
-          "title": "Misallocating Misallocation?"
-        }
-      ]
     }
   ],
   "community-origins": [
@@ -118,14 +98,9 @@
       "label": "Academic citation",
       "links": [
         {
-          "label": "Munshi, Annual Review of Economics (2020, pp. 513–515, on the 2019 draft)",
-          "url": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/f/3899/files/2021/08/Social-Networks-and-Migration.pdf#page=11",
-          "title": "Social Networks and Migration"
-        },
-        {
-          "label": "Barwick et al., American Economic Review (2023, online appendix, p. 5, citing the VoxDev column)",
-          "url": "https://assets.aeaweb.org/asset-server/files/18489.pdf#page=5",
-          "title": "Information, Mobile Communication, and Referral Effects — Online Appendix"
+          "label": "Barwick et al., American Economic Review (2023, p. 1175, citing the 2018 draft)",
+          "url": "https://panlebarwick.github.io/papers/Referral_BLPW.pdf#page=6",
+          "title": "Information, Mobile Communication, and Referral Effects"
         }
       ]
     }
